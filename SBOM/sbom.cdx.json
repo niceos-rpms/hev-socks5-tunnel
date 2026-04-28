@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/heiher/hev-socks5-tunnel"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT AND BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "hev-socks5-tunnel",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "hev-socks5-tunnel"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.14.4-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "d9c33001968efb09a23232726131399bec4757e5a24736c79978da784e2547dc"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "21650d98384d6650f3a6e19fcd9f2857f77dbb87e16ee72ac2b6b7d584260681"
+        }
+      ],
+      "purl": "pkg:rpm/hev-socks5-tunnel@2.14.4-1",
+      "type": "library",
+      "version": "2.14.4-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "90e06a5dc0c139c335d50f5a1645672113a366d30066bc5ff056ab73dc39a24d"
+        }
+      ],
+      "name": "hev-socks5-tunnel-2.14.4.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/heiher/hev-socks5-tunnel/releases/download/2.14.4/hev-socks5-tunnel-2.14.4.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "hev-socks5-tunnel-2.14.4.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/heiher/hev-socks5-tunnel"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT AND BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "hev-socks5-tunnel",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "hev-socks5-tunnel"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.14.4-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "d9c33001968efb09a23232726131399bec4757e5a24736c79978da784e2547dc"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "21650d98384d6650f3a6e19fcd9f2857f77dbb87e16ee72ac2b6b7d584260681"
+        }
+      ],
+      "purl": "pkg:rpm/hev-socks5-tunnel@2.14.4-1",
+      "type": "library",
+      "version": "2.14.4-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

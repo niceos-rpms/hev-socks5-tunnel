@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "hev-socks5-tunnel-2.14.4.tar.xz",
+      "gost12": "efa33098bd7181ddb2e4577df33861f30629f146e5a5e4dc8f792f2bf9999d02",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "hev-socks5-tunnel-2.14.4.tar.xz",
+      "remote_url": "https://github.com/heiher/hev-socks5-tunnel/releases/download/2.14.4/hev-socks5-tunnel-2.14.4.tar.xz",
+      "sha256": "90e06a5dc0c139c335d50f5a1645672113a366d30066bc5ff056ab73dc39a24d",
+      "size": 817540,
+      "token": "https://github.com/heiher/hev-socks5-tunnel/releases/download/2.14.4/hev-socks5-tunnel-2.14.4.tar.xz",
+      "wanted": "hev-socks5-tunnel-2.14.4.tar.xz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "hev-socks5-tunnel",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2.14.4-1",
+    "name": "hev-socks5-tunnel",
+    "release": "1",
+    "version": "2.14.4"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "hev-socks5-tunnel.spec",
+    "gost12": "a59a249bc148ffe14bb52f66de6b93942a1c87c7ca48914f3385c6b809e7d57c",
+    "preprocessed_sha256": "1279044963ee5abbceed700e9e81ec85aad1b7b3fa284f38e4414ad06ab11b2e",
+    "sha256": "d9c33001968efb09a23232726131399bec4757e5a24736c79978da784e2547dc"
+  }
+}

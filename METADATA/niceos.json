@@ -1,0 +1,104 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:heiher:hev-socks5-tunnel:*:*:*:*:*:*:*:*",
+      "reason": "github heiher/hev-socks5-tunnel"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:hev-socks5-tunnel:hev-socks5-tunnel:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc",
+      "glibc-devel",
+      "kernel-headers",
+      "make"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/hev-socks5-tunnel@2.14.4-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": true,
+    "sources_added": 1,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "21650d98384d6650f3a6e19fcd9f2857f77dbb87e16ee72ac2b6b7d584260681",
+  "metadata_format": 2,
+  "package_dir": "hev-socks5-tunnel",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/hev-socks5-tunnel.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "hev-socks5-tunnel-2.14.4.tar.xz",
+        "gost12": "efa33098bd7181ddb2e4577df33861f30629f146e5a5e4dc8f792f2bf9999d02",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "hev-socks5-tunnel-2.14.4.tar.xz",
+        "remote_url": "https://github.com/heiher/hev-socks5-tunnel/releases/download/2.14.4/hev-socks5-tunnel-2.14.4.tar.xz",
+        "sha256": "90e06a5dc0c139c335d50f5a1645672113a366d30066bc5ff056ab73dc39a24d",
+        "size": 817540,
+        "token": "https://github.com/heiher/hev-socks5-tunnel/releases/download/2.14.4/hev-socks5-tunnel-2.14.4.tar.xz",
+        "wanted": "hev-socks5-tunnel-2.14.4.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.14.4-1",
+    "gost12": "a59a249bc148ffe14bb52f66de6b93942a1c87c7ca48914f3385c6b809e7d57c",
+    "license": "MIT AND BSD-3-Clause",
+    "name_tag": "hev-socks5-tunnel",
+    "preprocessed_sha256": "1279044963ee5abbceed700e9e81ec85aad1b7b3fa284f38e4414ad06ab11b2e",
+    "release": "1",
+    "sha256": "d9c33001968efb09a23232726131399bec4757e5a24736c79978da784e2547dc",
+    "summary": "Lightweight tun2socks client over a SOCKS5 proxy",
+    "url": "https://github.com/heiher/hev-socks5-tunnel",
+    "version": "2.14.4"
+  },
+  "upstream_hints": {
+    "github": [
+      "heiher/hev-socks5-tunnel"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "actions": [
+    "spec_created",
+    "source_added:hev-socks5-tunnel-2.14.4.tar.xz",
+    "sources_sha256_written",
+    "sources_extra_sha256_written",
+    "sources_gost_written",
+    "sources_extra_gost_written",
+    "lock_written",
+    "metadata_written"
+  ],
+  "diff": {
+    "package": "hev-socks5-tunnel",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": true,
+        "new": "2.14.4-1",
+        "old": null
+      },
+      "name": {
+        "changed": false,
+        "new": "hev-socks5-tunnel",
+        "old": null
+      },
+      "release": {
+        "changed": true,
+        "new": "1",
+        "old": null
+      },
+      "version": {
+        "changed": true,
+        "new": "2.14.4",
+        "old": null
+      }
+    },
+    "sources": {
+      "added": [
+        "hev-socks5-tunnel-2.14.4.tar.xz"
+      ],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 0,
+      "removed": [],
+      "unchanged": []
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": null,
+      "exists_in_core": false,
+      "new_sha256": "d9c33001968efb09a23232726131399bec4757e5a24736c79978da784e2547dc",
+      "old_lock_sha256": null
+    },
+    "spec_file": "hev-socks5-tunnel.spec",
+    "status": "new"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "hev-socks5-tunnel",
+  "run_id": "20260428T134426Z"
+}
