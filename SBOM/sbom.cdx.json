@@ -23,29 +23,29 @@
         },
         {
           "name": "niceos:evr",
-          "value": "2.14.4-1"
+          "value": "2.15.0-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "d9c33001968efb09a23232726131399bec4757e5a24736c79978da784e2547dc"
+          "value": "9e893340e87b571361545709de0a4ec4ec40b6033532ed5d2d62aa4b426fde47"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "21650d98384d6650f3a6e19fcd9f2857f77dbb87e16ee72ac2b6b7d584260681"
+          "value": "7355518273a8585471be6d11aee845a533c7729c5041dba3193f040a28406849"
         }
       ],
-      "purl": "pkg:rpm/hev-socks5-tunnel@2.14.4-1",
+      "purl": "pkg:rpm/hev-socks5-tunnel@2.15.0-1",
       "type": "library",
-      "version": "2.14.4-1"
+      "version": "2.15.0-1"
     },
     {
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "90e06a5dc0c139c335d50f5a1645672113a366d30066bc5ff056ab73dc39a24d"
+          "content": "8ebee22282b8f952ebae330c8d9957a5fd1e15fb1aa67e059b8334b2b09c17f6"
         }
       ],
-      "name": "hev-socks5-tunnel-2.14.4.tar.xz",
+      "name": "hev-socks5-tunnel-2.15.0.tar.xz",
       "properties": [
         {
           "name": "niceos:source_kind",
@@ -57,11 +57,11 @@
         },
         {
           "name": "niceos:source_token",
-          "value": "https://github.com/heiher/hev-socks5-tunnel/releases/download/2.14.4/hev-socks5-tunnel-2.14.4.tar.xz"
+          "value": "https://github.com/heiher/hev-socks5-tunnel/releases/download/2.15.0/hev-socks5-tunnel-2.15.0.tar.xz"
         },
         {
           "name": "niceos:pool_path",
-          "value": "hev-socks5-tunnel-2.14.4.tar.xz"
+          "value": "hev-socks5-tunnel-2.15.0.tar.xz"
         }
       ],
       "type": "file"
@@ -90,20 +90,20 @@
         },
         {
           "name": "niceos:evr",
-          "value": "2.14.4-1"
+          "value": "2.15.0-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "d9c33001968efb09a23232726131399bec4757e5a24736c79978da784e2547dc"
+          "value": "9e893340e87b571361545709de0a4ec4ec40b6033532ed5d2d62aa4b426fde47"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "21650d98384d6650f3a6e19fcd9f2857f77dbb87e16ee72ac2b6b7d584260681"
+          "value": "7355518273a8585471be6d11aee845a533c7729c5041dba3193f040a28406849"
         }
       ],
-      "purl": "pkg:rpm/hev-socks5-tunnel@2.14.4-1",
+      "purl": "pkg:rpm/hev-socks5-tunnel@2.15.0-1",
       "type": "library",
-      "version": "2.14.4-1"
+      "version": "2.15.0-1"
     },
     "tools": [
       {
